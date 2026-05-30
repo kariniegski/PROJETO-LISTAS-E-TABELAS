@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas e Tabelas HTML5</title>
+    <!-- Ligação ao CSS -->
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+
+<body>
+    <!--LISTAS NÃO ORDENADAS -->
+    <section>
+        <h2>FRUTAS</h2>
+        <ul>
+            <li>MAÇA</li>
+            <li>BANANA</li>
+            <li>PERA</li>
+            <li>UVA</li>
+            <li>LARANJA</li>
+            <li>MORANGO</li>
+        </ul>
+    </section>
+
+    <!--LISTAS ORDENADAS-->
+    <section>
+        <h2>PASSOS PARA FAZER CHÁ</h2>
+        <ol>
+            <li>FERVER A ÁGUA </li>
+            <li>COLOCAR O CHÁ NA CHAVENA</li>
+            <li>ADICIONAR A ÁGUA QUENTE</li>
+            <li>ESPERAR 5 MINUTOS</li>
+            <li>SERVIR O CHÁ </li>
+        </ol>
+
+        <h3>ORDEM INVERTIDA</h3>
+        <ol reversed>
+            <li>SERVIR O CHÁ</li>
+            <li>ESPERAR 5 MINUTOS</li>
+            <li>ADICIONAR A ÁGUA QUENTE</li>
+            <li>COLOCAR O CHÁ NA CHAVENA</li>
+            <li>FERVER A ÁGUA</li>
+        </ol>
+    </section>
+
+    <!--LISTA DE DEFINIÇÃO-->
+    <section>
+        <h2>TERMOS WEB</h2>
+        <dl>
+            <dt>HTML</dt>
+            <dd>LINGUAGEM DE MARCAÇÃO USADA PARA CRIAR PÁGINAS WEB.</dd>
+
+            <dt>CSS</dt>
+            <dd>USADO PARA ESTILIZAR PÁGINAS WEB.</dd>
+            <dd>CONTROLA CORES, TAMANHOS E LAYOUTS</dd>
+
+            <dt>JAVASCRIPT</dt>
+            <dd>LINGUAGEM USADA PARA ADICIONAR INTERATIVIDADE AOS SITES.</dd>
+        </dl>
+    </section>
+
+    <!--TABELA-->
+    <section>
+        <h2>HÓRARIOS DE AULA</h2>
+        <table aria-label="TABELA DE HÓRARIOS DE AULA">
+            <caption>HÓRARIO SEMANAL DE AULAS</caption>
+            <colgroup>
+                <col style="width: 30%;">
+                <col class="destaque">
+                <col>
+            </colgroup>
+            <thead>
+                <tr>
+                    <th scope="col">DIA</th>
+                    <th scope="col">DISCIPLINA</th>
+                    <th scope="col">HORA</th>
+                    <th scope="col">SALA</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>
