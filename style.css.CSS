@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+.destaque {
+    background-color: lightyellow;
+}
+
+tfoot {
+    background-color: lightgray;
+    font-weight: bold;
+}
